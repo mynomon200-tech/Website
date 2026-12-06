@@ -1,0 +1,1 @@
+{"name":"gde-online","version":"2.0.0","private":true,"dependencies":{"firebase-admin":"^13.4.0"},"engines":{"node":"22.x"}}
